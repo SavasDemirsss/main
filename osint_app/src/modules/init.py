@@ -1,0 +1,1 @@
+# Bu dosyayı boş bırakın - sadece dosyayı oluşturun
